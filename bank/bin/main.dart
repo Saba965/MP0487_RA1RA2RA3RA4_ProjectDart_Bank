@@ -100,7 +100,7 @@ int openAccount(List<BankAccount> accounts, int nextAccountNumber) {
     ownerName: ownerName,
     email: email,
     accountType: accountType,
-    balance: 0.0,
+    balance: 1000.0,
   );
   accounts.add(account);
   print('${AppConstants.accountCreatedMessage} Number: ${account.accountNumber}');
@@ -117,7 +117,7 @@ void showAccountData(List<BankAccount> accounts) {
   print('Type: ${account.accountType}');
   print('Opened: ${account.openedAt.toIso8601String().split('T').first}');
   print('Status: ${account.isActive ? 'Active' : 'Closed'}');
-  print('Balance: ${formatCurrency(account.balance)}');
+  print('Balance: ${account.balance}');
 }
 
 void showBalance(List<BankAccount> accounts) {
