@@ -51,7 +51,7 @@ void main() {
       case '5':
         processTransaction(accounts, isDeposit: true);
       case '6':
-        processTransaction(accounts, isDeposit: false);
+        processTransaction(accounts, isDeposit: true);
       case '7':
         closeAccount(accounts);
       case '8':
